@@ -102,8 +102,3 @@ print(info["physical_resolution_mm_per_px"], info["source_image"])  # 0.053 Full
 
 - `Full_size/images/`: 29 original images; 20 at 0.053 mm/px (scale IDs 3/4) and 9 at 0.060 mm/px (scale ID 5).
 - `1x` tiles: 1096 in `train`, 313 in `val`, 157 in `test`, 1566 in total (`images_clear` has the same counts).
-
-## Notes
-
-- `Full_size/labels/` contains, in addition to the labels for the 29 original images, several label files with no corresponding image in `Full_size/images/`; treat files actually present in `images/` as the canonical set for both original images and tiles.
-- Tiles in `0.5x/` and `0.25x/` match those in `1x/` one-to-one in file name and split (`train`/`val`/`test`); the same file-name prefix can be used to trace a tile back to its source.
