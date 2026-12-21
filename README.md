@@ -105,7 +105,7 @@ print(info["physical_resolution_mm_per_px"], info["source_image"])  # 0.053 Full
 
 ## Bubble Physical Size Distribution
 
-Per-image statistics of physical bubble diameter, computed from the YOLO boxes in `Full_size/labels` using the physical resolutions above. Bubble diameter is defined as the area-equivalent circular diameter `d = sqrt(w_mm * h_mm)`, where `w_mm` and `h_mm` are the bounding-box width and height converted to millimeters using the image pixel dimensions and its physical resolution. All diameters and percentiles are in millimeters; the last four columns give the percentage of bubbles in each size range.
+All diameters and percentiles are in millimeters; the last four columns give the percentage of bubbles in each size range.
 
 Dataset totals: 29 original images, 97,408 bubbles; overall median 0.424 mm, mean 0.543 mm, range 0.053–2.888 mm.
 
